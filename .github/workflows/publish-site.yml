@@ -34,16 +34,22 @@ jobs:
           cache: pip
       - name: Install site builder dependency
         run: pip install -r requirements.txt
-      - name: Refresh mathematics news (scheduled runs only)
-        if: github.event_name == 'schedule'
+      - name: Refresh mathematics news (monthly, manually, or on first deployment)
+        shell: bash
         run: |
-          python scripts/update_math_news.py || echo 'News feed unavailable; retaining previous stories'
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/math-news.json
-          if ! git diff --cached --quiet; then
-            git commit -m 'Refresh mathematics headlines'
-            git push
+          # Initialize an empty news list on the first deploy. Later pushes
+          # from Pages CMS do not need to refetch; the monthly schedule does.
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] || [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || python -c 'import json,sys; data=json.load(open("assets/math-news.json")); sys.exit(0 if not data.get("articles") else 1)'; then
+            python scripts/update_math_news.py || echo 'News feed unavailable; retaining previous stories'
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add assets/math-news.json
+            if ! git diff --cached --quiet; then
+              git commit -m 'Refresh mathematics headlines'
+              git push
+            fi
+          else
+            echo "Using existing monthly mathematics headlines."
           fi
       - name: Build site from Pages CMS content
         run: python scripts/build_site.py --output site
