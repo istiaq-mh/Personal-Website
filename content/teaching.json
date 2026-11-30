@@ -1,0 +1,51 @@
+{
+  "intro_heading": "Teaching across institutions and contexts.",
+  "intro_paragraphs": [
+    "My teaching experience includes faculty appointments at Stephen F. Austin State University, Penn State Fayette, and Southern Utah University, as well as earlier appointments in Louisiana and Bangladesh.",
+    "I value creating opportunities for students to engage with mathematics as a way of reasoning about unfamiliar problems. More detailed course descriptions and teaching materials can be added as they become available."
+  ],
+  "appointments": [
+    {
+      "period": "2023 – Present",
+      "position": "Assistant Professor of Mathematics",
+      "institution": "Stephen F. Austin State University",
+      "location": "Nacogdoches, Texas"
+    },
+    {
+      "period": "2021 – 2023",
+      "position": "Assistant Teaching Professor",
+      "institution": "Pennsylvania State University, Fayette",
+      "location": "Lemont Furnace, Pennsylvania"
+    },
+    {
+      "period": "2020 – 2021",
+      "position": "Lecturer",
+      "institution": "Southern Utah University",
+      "location": "Cedar City, Utah"
+    },
+    {
+      "period": "August 2013 – December 2015",
+      "position": "Graduate Teaching Assistant",
+      "institution": "University of Louisiana at Lafayette",
+      "location": "Lafayette, Louisiana"
+    },
+    {
+      "period": "2011 – 2013",
+      "position": "Lecturer / Senior Lecturer",
+      "institution": "United International University",
+      "location": "Dhaka, Bangladesh"
+    },
+    {
+      "period": "2010 – 2011",
+      "position": "Lecturer",
+      "institution": "Eastern University",
+      "location": "Dhaka, Bangladesh"
+    },
+    {
+      "period": "2010",
+      "position": "Lecturer",
+      "institution": "University of Information Technology and Sciences",
+      "location": "Dhaka, Bangladesh"
+    }
+  ]
+}

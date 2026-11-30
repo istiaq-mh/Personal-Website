@@ -1,0 +1,58 @@
+name: Build and publish academic website
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # Update mathematics headlines monthly and redeploy on the fifth of each month.
+    - cron: '17 13 5 * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install site builder dependency
+        run: pip install -r requirements.txt
+      - name: Refresh mathematics news (scheduled runs only)
+        if: github.event_name == 'schedule'
+        run: |
+          python scripts/update_math_news.py || echo 'News feed unavailable; retaining previous stories'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/math-news.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Refresh mathematics headlines'
+            git push
+          fi
+      - name: Build site from Pages CMS content
+        run: python scripts/build_site.py --output site
+      - name: Set up Pages
+        uses: actions/configure-pages@v5
+      - name: Upload static site artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

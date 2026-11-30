@@ -1,0 +1,49 @@
+{
+  "intro_heading": "From mathematical structure to biological insight.",
+  "intro_paragraphs": [
+    "My research studies the long-term behavior of mathematical models, particularly discrete-time predator–prey systems. Questions of persistence, stability, stage structure, and population evolution are recurring themes.",
+    "Related projects use optimization, numerical analysis, and machine-learning methods in applied settings."
+  ],
+  "themes": [
+    {
+      "label": "01 / MATHEMATICAL BIOLOGY",
+      "title": "Predator–prey systems and stage structure",
+      "description": "Investigating how the life stages of prey and predators influence persistence, equilibrium stability, and dynamical behavior. The CV identifies work on systems in which both species are stage-structured.",
+      "tags": [
+        "Population persistence",
+        "Stage-structured models",
+        "Discrete-time systems"
+      ]
+    },
+    {
+      "label": "02 / DYNAMICAL SYSTEMS",
+      "title": "Long-term dynamics, stability, and complex behavior",
+      "description": "Analyzing equilibria, cycles, and nonlinear dynamics in interacting populations, including the role of prey dynamics in shaping predator–prey interactions.",
+      "tags": [
+        "Stability",
+        "Cycles",
+        "Complex dynamics"
+      ]
+    },
+    {
+      "label": "03 / EVOLUTIONARY ECOLOGY",
+      "title": "Evolution and resistance to environmental stress",
+      "description": "Studying how prey evolution, including toxicant resistance, may affect survival and the dynamics of structured predator and prey populations.",
+      "tags": [
+        "Trait evolution",
+        "Toxicant resistance",
+        "Population ecology"
+      ]
+    },
+    {
+      "label": "04 / COMPUTATION & APPLICATIONS",
+      "title": "Data-driven models and applied mathematics",
+      "description": "Research interests documented in the CV include machine-learning approaches to clinical outcomes, demographic and stochastic modeling of lizard populations, and computational optimization.",
+      "tags": [
+        "Machine learning",
+        "Matrix models",
+        "Optimization"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+# Pages CMS — sign in at https://app.pagescms.org and select this GitHub repo.
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+- name: publications
+  label: Publications
+  type: file
+  path: content/publications.json
+  operations: false
+  list: true
+  fields:
+  - name: title
+    type: string
+    label: Paper title
+  - name: authors
+    type: string
+  - name: year
+    type: number
+  - name: type
+    type: select
+    options:
+      values:
+      - journal
+      - chapter
+      - report
+  - name: venue
+    type: string
+    label: Journal / publisher / venue
+  - name: doi
+    type: string
+    label: DOI (without https://doi.org/)
+  - name: featured
+    type: boolean
+    label: Show on homepage
+- name: presentations
+  label: Conference & Colloquium Talks
+  type: file
+  path: content/presentations.json
+  operations: false
+  list: true
+  fields:
+  - name: title
+    type: string
+    label: Talk title
+  - name: date_label
+    type: string
+    label: Date for display
+  - name: date_iso
+    type: string
+    label: Date YYYY-MM-DD (optional)
+  - name: venue
+    type: string
+    label: Conference / session
+  - name: description
+    type: text
+    label: Short summary
+  - name: details
+    type: string
+    label: Time, room, location details
+    list: true
+  - name: collaborator
+    type: string
+    label: Coauthor / collaborators
+  - name: status
+    type: select
+    options:
+      values:
+      - upcoming
+      - presented
+  - name: featured
+    type: boolean
+    label: Feature as large card
+- name: research
+  label: Research Overview & Themes
+  type: file
+  path: content/research.json
+  operations: false
+  fields:
+  - name: intro_heading
+    type: string
+    label: Research overview heading
+  - name: intro_paragraphs
+    type: string
+    label: Research overview paragraphs
+    list: true
+  - name: themes
+    type: object
+    label: Research theme cards
+    list: true
+    fields:
+    - name: label
+      type: string
+      label: Category label
+    - name: title
+      type: string
+      label: Card title
+    - name: description
+      type: text
+      label: Card description
+    - name: tags
+      type: string
+      label: Keyword tags
+      list: true
+- name: teaching
+  label: Teaching & Appointments
+  type: file
+  path: content/teaching.json
+  operations: false
+  fields:
+  - name: intro_heading
+    type: string
+    label: Teaching heading
+  - name: intro_paragraphs
+    type: string
+    label: Teaching introduction
+    list: true
+  - name: appointments
+    type: object
+    label: Teaching appointments
+    list: true
+    fields:
+    - name: period
+      type: string
+    - name: position
+      type: string
+    - name: institution
+      type: string
+    - name: location
+      type: string
+- name: mentorship
+  label: Undergraduate Research
+  type: file
+  path: content/mentorship.json
+  operations: false
+  list: true
+  fields:
+  - name: name
+    type: string
+    label: Student name
+  - name: badge
+    type: string
+    label: Display badge
+  - name: meta
+    type: string
+    label: Context / year
+  - name: project_title
+    type: string
+    label: Project title
+  - name: description
+    type: text
+    label: Public project summary
+  - name: presentations
+    type: string
+    label: Poster & presentation details
+    list: true
+  - name: tags
+    type: string
+    label: Topic tags
+    list: true
+- name: service
+  label: Professional Service & Outreach
+  type: file
+  path: content/service.json
+  operations: false
+  fields:
+  - name: professional
+    type: string
+    label: Professional reviewing, service and leadership
+    list: true
+  - name: outreach
+    type: string
+    label: Student engagement and outreach
+    list: true
+- name: resources
+  label: Student Resource Links
+  type: file
+  path: content/resources.json
+  operations: false
+  list: true
+  fields:
+  - name: title
+    type: string
+    label: Name of tool
+  - name: category
+    type: select
+    label: Category
+    options:
+      values:
+      - graphing
+      - calculus
+      - computation
+      - writing
+  - name: url
+    type: string
+    label: Website URL
+  - name: thumbnail
+    type: image
+    label: Thumbnail
+  - name: icon
+    type: string
+    label: Small symbol
+  - name: description
+    type: text
+    label: How students use it
+  - name: suitable_for
+    type: string
+    label: Courses / subjects
+- name: homepage
+  label: Homepage Biography
+  type: file
+  path: content/homepage.json
+  operations: false
+  fields:
+  - name: about_paragraphs
+    type: string
+    label: About Me paragraphs
+    list: true
+settings:
+  content:
+    merge: true

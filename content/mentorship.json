@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Cameron Johnson",
+    "badge": "STUDENT RESEARCH POSTER",
+    "meta": "Stephen F. Austin State University",
+    "project_title": "Dynamics of stage-structure predator-prey model: A mathematical modeling approach",
+    "description": "Collaborated on an undergraduate research project in stage-structured predator–prey modeling and presented the work in a research poster.",
+    "presentations": [],
+    "tags": [
+      "Mathematical biology",
+      "Undergraduate research"
+    ]
+  },
+  {
+    "name": "Brent Morrison",
+    "badge": "POSTER + ORAL PRESENTATION",
+    "meta": "2026",
+    "project_title": "Dynamics of Spotted Lanternfly Through Mathematical Modeling",
+    "description": "Collaborated on a continuous-time model of spotted lanternfly population dynamics, tracking the egg, nymph, and adult stages and studying equilibrium behavior and numerical simulations.",
+    "presentations": [
+      "Poster: College of Sciences and Mathematics Undergraduate Research Showcase, Stephen F. Austin State University.",
+      "Oral presentation: “A Baseline Mathematical Model for Understanding Spotted Lanternfly Population Dynamics,” Texas Undergraduate Mathematics Conference (TUMC), Nacogdoches, 2026."
+    ],
+    "tags": [
+      "Spotted lanternfly",
+      "Stage-structured ODEs",
+      "Student presentations"
+    ]
+  }
+]

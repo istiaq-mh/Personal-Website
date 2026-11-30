@@ -1,0 +1,138 @@
+[
+  {
+    "title": "Stage-Structured Predator–Prey Dynamics under Continuous and Seasonal Prey Reproduction",
+    "date_label": "January 12, 2027",
+    "date_iso": "2027-01-12",
+    "venue": "AMS Contributed Paper Session on Mathematical Biology, I",
+    "description": "A study of juvenile–adult predator–prey models with continuous and seasonally varying prey reproduction, examining persistence and how seasonal breeding may influence predator-free prey populations.",
+    "details": [
+      "Tuesday · 10:30–10:45 a.m.",
+      "E266, Lakeside Center · McCormick Place",
+      "Chicago, Illinois"
+    ],
+    "collaborator": "Coauthor: Clint Richardson, Stephen F. Austin State University.",
+    "status": "upcoming",
+    "featured": true
+  },
+  {
+    "title": "Dynamics of a General Stage-Structured Predator–Prey Model",
+    "date_label": "Fall 2026",
+    "date_iso": "",
+    "venue": "Department of Mathematics and Statistics Colloquium · Stephen F. Austin State University",
+    "description": "This talk explored a discrete-time model with juvenile and adult stages in both predator and prey populations, addressing long-term persistence, equilibrium stability, and the possibility of complex dynamics.",
+    "details": [],
+    "collaborator": "Nacogdoches, Texas · Fall 2026",
+    "status": "presented",
+    "featured": true
+  },
+  {
+    "title": "The role of anti-predator behaviors and prey evolution in predator-prey systems",
+    "date_label": "January 2026",
+    "date_iso": "",
+    "venue": "Joint Mathematics Meetings · Washington, D.C.",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Integrating vigilance, refuge use, and trait evolution in predator-prey models",
+    "date_label": "November 2025",
+    "date_iso": "",
+    "venue": "Mathematics and Statistics Colloquium, Stephen F. Austin State University · Nacogdoches, Texas",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Mathematical modeling for understanding the dynamics of population biology",
+    "date_label": "October 2025",
+    "date_iso": "",
+    "venue": "Mathematics and Statistics Senior Seminar, Stephen F. Austin State University · Nacogdoches, Texas",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "An investigation of a discrete-time predator-prey model with stage structure in both species",
+    "date_label": "January 2025",
+    "date_iso": "",
+    "venue": "Joint Mathematics Meetings · Seattle, Washington",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Study of prey stage structure and overcompensatory prey density dependence models on predator-prey dynamics",
+    "date_label": "February 2025",
+    "date_iso": "",
+    "venue": "Mathematics and Statistics Colloquium, Stephen F. Austin State University · Nacogdoches, Texas",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Impacts of prey stage structure and overcompensatory prey density dependence on predator-prey dynamics",
+    "date_label": "January 2024",
+    "date_iso": "",
+    "venue": "Joint Mathematics Meetings · San Francisco, California",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Persistence and stability analysis of a discrete-time predator-prey model with stage-structure in the predator",
+    "date_label": "2021",
+    "date_iso": "",
+    "venue": "SIAM Conference on Applications of Dynamical Systems · Virtual",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Prey evolution of toxicant resistance enables survival of a stage-structured predator",
+    "date_label": "February 2020",
+    "date_iso": "",
+    "venue": "Gulf of Mexico Oil Spill & Ecosystem Science Conference · Tampa, Florida",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "Persistence of a discrete-time predator-prey model with stage-structure in the predator (invited)",
+    "date_label": "January 2020",
+    "date_iso": "",
+    "venue": "Joint Mathematics Meetings · Denver, Colorado",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  },
+  {
+    "title": "The effect of prey evolution on predator-prey dynamics (invited)",
+    "date_label": "January 2019",
+    "date_iso": "",
+    "venue": "Joint Mathematics Meetings · Baltimore, Maryland",
+    "description": "",
+    "details": [],
+    "collaborator": "",
+    "status": "presented",
+    "featured": false
+  }
+]

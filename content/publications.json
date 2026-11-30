@@ -1,0 +1,110 @@
+[
+  {
+    "year": 2025,
+    "type": "journal",
+    "authors": "M. N. Raihen, M. I. Hossain, V. Chellamuthu, and A. Veprauskas",
+    "title": "Predicting clinical outcomes in liver cirrhosis using machine learning and data balancing technique",
+    "venue": "Computational Journal of Mathematical and Statistical Sciences, 4(2), 664–696",
+    "doi": "10.21608/cjmss.2025.397747.1213",
+    "featured": true
+  },
+  {
+    "year": 2024,
+    "type": "journal",
+    "authors": "A. S. Ackleh, M. I. Hossain, and A. Veprauskas",
+    "title": "Examining the influence of prey dynamics on predator-prey interactions",
+    "venue": "Journal of Difference Equations and Applications, 30(8), 1194–1221",
+    "doi": "10.1080/10236198.2024.2339336",
+    "featured": true
+  },
+  {
+    "year": 2022,
+    "type": "chapter",
+    "authors": "S. Zobaed, M. F. Rabby, M. I. Hossain, E. Hossain, M. S. Hasan, A. Karim, and K. M. Hasib",
+    "title": "DeepFakes: Detecting forged and synthetic media content using machine learning",
+    "venue": "Artificial Intelligence in Cyber Security: Impact and Implications, Springer, pp. 177–201 (first online 2022; CV also lists 2021)",
+    "doi": "10.1007/978-3-030-88040-8_7",
+    "featured": false
+  },
+  {
+    "year": 2021,
+    "type": "journal",
+    "authors": "A. S. Ackleh, M. I. Hossain, and A. Veprauskas",
+    "title": "Corrigendum to ‘Persistence and stability analysis of discrete-time predator-prey models: A study of population and evolutionary dynamics’",
+    "venue": "Journal of Difference Equations and Applications, 27(3), 478–479",
+    "doi": "",
+    "featured": false
+  },
+  {
+    "year": 2020,
+    "type": "chapter",
+    "authors": "A. S. Ackleh, M. I. Hossain, A. Veprauskas, and A. Zhang",
+    "title": "Persistence of a discrete-time predator-prey model with stage-structure in the predator",
+    "venue": "Progress on Difference Equations and Discrete Dynamical Systems, Springer Proceedings in Mathematics & Statistics, vol. 341",
+    "doi": "10.1007/978-3-030-60107-2_6",
+    "featured": false
+  },
+  {
+    "year": 2020,
+    "type": "journal",
+    "authors": "A. S. Ackleh, M. I. Hossain, A. Veprauskas, and A. Zhang",
+    "title": "Long-term dynamics of discrete-time predator-prey models: Stability of equilibria, cycles, and chaos",
+    "venue": "Journal of Difference Equations and Applications",
+    "doi": "10.1080/10236198.2020.1786818",
+    "featured": true
+  },
+  {
+    "year": 2019,
+    "type": "journal",
+    "authors": "A. S. Ackleh, M. I. Hossain, A. Veprauskas, and A. Zhang",
+    "title": "Persistence and stability analysis of discrete-time predator-prey models: A study of population and evolutionary dynamics",
+    "venue": "Journal of Difference Equations and Applications",
+    "doi": "10.1080/10236198.2019.1669579",
+    "featured": false
+  },
+  {
+    "year": 2017,
+    "type": "journal",
+    "authors": "J. T. Guilbeau, M. I. Hossain, S. D. Karhbet, R. B. Kearfott, T. S. Sanusi, and L. Zhao",
+    "title": "A review of computation of mathematically rigorous bounds on optima of linear programs",
+    "venue": "Journal of Global Optimization, 68(3), 677–683",
+    "doi": "10.1007/s10898-016-0489-2",
+    "featured": false
+  },
+  {
+    "year": 2016,
+    "type": "report",
+    "authors": "J. T. Guilbeau, M. I. Hossain, S. D. Karhbet, R. B. Kearfott, T. S. Sanusi, and L. Zhao",
+    "title": "Advice for mathematically rigorous bounds on optima of linear programs",
+    "venue": "Technical report, University of Louisiana at Lafayette",
+    "doi": "",
+    "featured": false
+  },
+  {
+    "year": 2015,
+    "type": "journal",
+    "authors": "S. M. S. Rana, F. Nasrin, and M. I. Hossain",
+    "title": "Dynamics of a predator-prey interaction in chemostat with variable yield",
+    "venue": "Journal of Sustainability Science and Management, 10(2), 16–23",
+    "doi": "",
+    "featured": false
+  },
+  {
+    "year": 2013,
+    "type": "journal",
+    "authors": "M. I. Hossain and M. B. Hasan",
+    "title": "A decomposition technique for solving integer programming problems",
+    "venue": "GANIT: Journal of Bangladesh Mathematical Society, 33, 1–11",
+    "doi": "",
+    "featured": false
+  },
+  {
+    "year": 2013,
+    "type": "journal",
+    "authors": "M. I. Hossain and M. B. Hasan",
+    "title": "An improved decomposition algorithm and computer technique for solving LPs",
+    "venue": "IJBAS-IJENS, 11(3), 14–26",
+    "doi": "",
+    "featured": false
+  }
+]

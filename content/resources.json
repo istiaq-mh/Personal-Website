@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Desmos Graphing",
+    "category": "graphing",
+    "url": "https://www.desmos.com/calculator",
+    "thumbnail": "assets/thumbnails/desmos-graphing.svg",
+    "icon": "∿",
+    "description": "Graph functions, explore transformations, visualize curves, and investigate intersections.",
+    "suitable_for": "Algebra · Calculus · Multivariable"
+  },
+  {
+    "title": "Desmos 3D",
+    "category": "graphing",
+    "url": "https://www.desmos.com/3d",
+    "thumbnail": "assets/thumbnails/desmos-3d.svg",
+    "icon": "xyz",
+    "description": "Explore three-dimensional surfaces, parametric curves, vectors, and intersections in space.",
+    "suitable_for": "Calculus III · Multivariable calculus"
+  },
+  {
+    "title": "Desmos Scientific",
+    "category": "graphing",
+    "url": "https://www.desmos.com/scientific",
+    "thumbnail": "assets/thumbnails/desmos-scientific.svg",
+    "icon": "π",
+    "description": "A convenient scientific calculator for evaluating expressions and checking numerical work.",
+    "suitable_for": "All levels"
+  },
+  {
+    "title": "Derivative Calculator",
+    "category": "calculus",
+    "url": "https://www.derivative-calculator.net/",
+    "thumbnail": "assets/thumbnails/derivative-calculator.svg",
+    "icon": "d/dx",
+    "description": "Check derivatives and review worked steps after attempting problems independently.",
+    "suitable_for": "Calculus I · Calculus III"
+  },
+  {
+    "title": "Integral Calculator",
+    "category": "calculus",
+    "url": "https://www.integral-calculator.com/",
+    "thumbnail": "assets/thumbnails/integral-calculator.svg",
+    "icon": "∫",
+    "description": "Evaluate definite and indefinite integrals and examine solution steps for practice.",
+    "suitable_for": "Calculus I · Calculus II"
+  },
+  {
+    "title": "SageMathCell",
+    "category": "computation",
+    "url": "https://sagecell.sagemath.org/",
+    "thumbnail": "assets/thumbnails/sagemathcell.svg",
+    "icon": "{ }",
+    "description": "Run SageMath code for symbolic calculations, matrices, and explorations in mathematics.",
+    "suitable_for": "Linear algebra · Numerical work"
+  },
+  {
+    "title": "Overleaf",
+    "category": "writing",
+    "url": "https://www.overleaf.com/",
+    "thumbnail": "assets/thumbnails/overleaf.svg",
+    "icon": "TₑX",
+    "description": "Write and collaborate on LaTeX documents, mathematical reports, and research projects.",
+    "suitable_for": "Technical writing · Projects"
+  },
+  {
+    "title": "LaTeX Tables Generator",
+    "category": "writing",
+    "url": "https://www.tablesgenerator.com/latex_tables",
+    "thumbnail": "assets/thumbnails/latex-tables.svg",
+    "icon": "▦",
+    "description": "Create formatted LaTeX tables from typed or pasted spreadsheet data.",
+    "suitable_for": "Reports · Technical writing"
+  }
+]
