@@ -194,8 +194,28 @@ def main():
         if source.name=='activities.html':build_activities(soup,data['presentations'],data['service'],data['mentorship'])
         if source.name=='cv.html':build_cv(soup,data['presentations'])
         if source.name=='resources.html':build_resources(soup,data['resources'])
+        # Declare the canonical address so search engines use the published
+        # GitHub Pages URL rather than an internal repository path.
+        base_url = 'https://istiaq-mh.github.io/Personal-Website/'
+        canonical = base_url if source.name == 'index.html' else base_url + source.name
+        if soup.head is not None:
+            tag = soup.new_tag('link', rel='canonical', href=canonical)
+            soup.head.append(tag)
         (output/source.name).write_text(str(soup)+'\n',encoding='utf8')
         count+=1
-    print(f'Built {count} pages in {output}')
+    # Generate a sitemap of the actual public HTML pages after each CMS build.
+    # Skip verification and asset files; lastmod is omitted rather than guessed.
+    from xml.sax.saxutils import escape as xml_escape
+    sitemap_urls = [
+        base_url if p.name == 'index.html' else base_url + p.name
+        for p in sorted(output.glob('*.html'))
+        if not p.name.startswith('google')
+    ]
+    sitemap = ('<?xml version="1.0" encoding="UTF-8"?>\n'
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+               + ''.join('  <url><loc>'+xml_escape(u)+'</loc></url>\n' for u in sitemap_urls)
+               + '</urlset>\n')
+    (output/'sitemap.xml').write_text(sitemap, encoding='utf8')
+    print(f'Built {count} pages and sitemap with {len(sitemap_urls)} URLs in {output}')
     return 0
 if __name__=='__main__':raise SystemExit(main())
