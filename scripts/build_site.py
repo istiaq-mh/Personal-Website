@@ -177,6 +177,11 @@ def main():
     if output.exists():shutil.rmtree(output)
     output.mkdir(parents=True)
     shutil.copytree(ROOT/'assets',output/'assets')
+    # Keep Google Search Console HTML verification tokens in the published root.
+    # GitHub Pages deploys output/ rather than the repository root.
+    for verification in ROOT.glob('google*.html'):
+        if verification.is_file():
+            shutil.copy2(verification, output / verification.name)
     (output/'.nojekyll').write_text('')
     data={n:load(n) for n in ['publications','presentations','research','teaching','service','mentorship','resources','homepage']}
     count=0
