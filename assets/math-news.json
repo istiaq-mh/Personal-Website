@@ -1,5 +1,35 @@
 {
-  "updated": null,
-  "articles": [],
-  "note": "Populated automatically after first successful GitHub Actions run."
+  "updated": "2026-11-30",
+  "articles": [
+    {
+      "title": "From solving to 'digesting': How mathematicians can adapt to the dramatic changes AI has brought to their field",
+      "url": "https://phys.org/news/2026-11-digesting-mathematicians-ai-brought-field.html",
+      "source": "Phys.org",
+      "published": "2026-11-26"
+    },
+    {
+      "title": "AI has solved a host of big math problems—here's why this threatens the whole field of mathematics",
+      "url": "https://phys.org/news/2026-11-ai-host-big-math-problems.html",
+      "source": "Phys.org",
+      "published": "2026-11-24"
+    },
+    {
+      "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
+      "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
+      "source": "Quanta Magazine",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Danish researchers find efficient solution to famous 174-year-old mathematical headache",
+      "url": "https://phys.org/news/2026-11-danish-efficient-solution-famous-year.html",
+      "source": "Phys.org",
+      "published": "2026-11-18"
+    },
+    {
+      "title": "Following the “mathocalypse,” mathematicians consider the future",
+      "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
+      "source": "MIT News",
+      "published": "2026-11-20"
+    }
+  ]
 }
