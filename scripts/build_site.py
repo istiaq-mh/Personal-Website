@@ -204,7 +204,7 @@ def main():
             })
             label = soup.new_tag('span', attrs={'class': 'site-visitor-label'})
             label.string = 'Visitors'
-            count = soup.new_tag('span', attrs={
+            counter_value = soup.new_tag('span', attrs={
                 'class': 'counterapi site-visitor-number',
                 'ns': 'istiaq-mh.github.io',
                 'key': 'Personal-Website',
@@ -215,9 +215,9 @@ def main():
                 'noLink': 'true',
                 'noAnim': 'true',
             })
-            count.string = '—'
+            counter_value.string = '—'
             counter.append(label)
-            counter.append(count)
+            counter.append(counter_value)
             footer.append(counter)
             # Defer loading so the external service cannot block page rendering.
             script = soup.new_tag('script', src='https://counterapi.com/c.js', defer='')
