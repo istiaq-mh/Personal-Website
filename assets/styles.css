@@ -271,3 +271,9 @@ a:focus-visible,button:focus-visible {outline-color:#8666ac}
 .student-tool[hidden]{display:none!important}
 .student-tool-thumbnail:focus-visible{outline:3px solid #5f259f;outline-offset:-3px}
 @media(prefers-reduced-motion:reduce){.student-tool,.student-tool-thumbnail img{transition:none!important}.student-tool:hover,.student-tool-thumbnail:hover img{transform:none!important}}
+
+/* Discreet shared website visitor count (footer, all pages). */
+.footer-bottom .site-visitor-counter{display:inline-flex;align-items:baseline;gap:6px;white-space:nowrap;color:inherit}
+.footer-bottom .site-visitor-label{font-size:11px;letter-spacing:.01em}
+.footer-bottom .site-visitor-number{font-variant-numeric:tabular-nums;color:#e6d9ee;font-weight:650;min-width:1.4ch}
+@media(max-width:650px){.footer-bottom{flex-wrap:wrap;justify-content:flex-start}.footer-bottom .site-visitor-counter{margin-left:auto}}
