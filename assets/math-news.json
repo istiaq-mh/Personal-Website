@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-05",
   "articles": [
+    {
+      "title": "How do mathematicians verify a proof? Developments in AI are disrupting a centuries‑old process",
+      "url": "https://phys.org/news/2026-12-mathematicians-proof-ai-disrupting-centuriesold.html",
+      "source": "Phys.org",
+      "published": "2026-12-04"
+    },
     {
       "title": "From solving to 'digesting': How mathematicians can adapt to the dramatic changes AI has brought to their field",
       "url": "https://phys.org/news/2026-11-digesting-mathematicians-ai-brought-field.html",
@@ -20,16 +26,10 @@
       "published": "2026-11-18"
     },
     {
-      "title": "Danish researchers find efficient solution to famous 174-year-old mathematical headache",
-      "url": "https://phys.org/news/2026-11-danish-efficient-solution-famous-year.html",
-      "source": "Phys.org",
-      "published": "2026-11-18"
-    },
-    {
-      "title": "Following the “mathocalypse,” mathematicians consider the future",
-      "url": "https://news.mit.edu/2026/following-mathocalypse-mathematicians-consider-future-1120",
-      "source": "MIT News",
-      "published": "2026-11-20"
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "source": "Quanta Magazine",
+      "published": "2026-12-02"
     }
   ]
 }
