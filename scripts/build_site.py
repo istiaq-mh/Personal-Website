@@ -194,8 +194,8 @@ def main():
         if source.name=='activities.html':build_activities(soup,data['presentations'],data['service'],data['mentorship'])
         if source.name=='cv.html':build_cv(soup,data['presentations'])
         if source.name=='resources.html':build_resources(soup,data['resources'])
-        # A shared, approximate site-wide unique-visitor total on all pages.
-        # Data comes from the Busuanzi-compatible hosted counting service.
+        # Display approximate site-wide unique visitors via the service's
+        # documented embed script (the provider handles counting and rendering).
         footer = soup.select_one('.footer-bottom')
         if footer is not None and soup.body is not None:
             counter = soup.new_tag('span', attrs={
@@ -205,15 +205,14 @@ def main():
             label = soup.new_tag('span', attrs={'class': 'site-visitor-label'})
             label.string = 'Visitors'
             number = soup.new_tag('span', attrs={
-                'class': 'site-visitor-number',
-                'data-site-unique-visitors': '',
-                'aria-live': 'polite'
+                'id': 'busuanzi_site_uv',
+                'class': 'site-visitor-number'
             })
             number.string = '…'
             counter.append(label)
             counter.append(number)
             footer.append(counter)
-            script = soup.new_tag('script', src='assets/visitor-counter.js', defer='')
+            script = soup.new_tag('script', src='https://busuanzi.9420.ltd/js', defer='')
             soup.body.append(script)
         # Declare the canonical address so search engines use the published
         # GitHub Pages URL rather than an internal repository path.
