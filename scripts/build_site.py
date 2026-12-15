@@ -194,33 +194,26 @@ def main():
         if source.name=='activities.html':build_activities(soup,data['presentations'],data['service'],data['mentorship'])
         if source.name=='cv.html':build_cv(soup,data['presentations'])
         if source.name=='resources.html':build_resources(soup,data['resources'])
-        # A single public, approximate unique-visitor count shared by all pages.
-        # CounterAPI.com is a third-party service; no database or login required.
+        # A shared, approximate site-wide unique-visitor total on all pages.
+        # Data comes from the Busuanzi-compatible hosted counting service.
         footer = soup.select_one('.footer-bottom')
         if footer is not None and soup.body is not None:
             counter = soup.new_tag('span', attrs={
                 'class': 'site-visitor-counter',
-                'aria-label': 'Approximate website visitor count',
+                'aria-label': 'Approximate unique website visitors'
             })
             label = soup.new_tag('span', attrs={'class': 'site-visitor-label'})
             label.string = 'Visitors'
-            counter_value = soup.new_tag('span', attrs={
-                'class': 'counterapi site-visitor-number',
-                'ns': 'istiaq-mh.github.io',
-                'key': 'Personal-Website',
-                'action': 'visit',
-                'unique': 'true',
-                'noCss': 'true',
-                'noIcon': 'true',
-                'noLink': 'true',
-                'noAnim': 'true',
+            number = soup.new_tag('span', attrs={
+                'class': 'site-visitor-number',
+                'data-site-unique-visitors': '',
+                'aria-live': 'polite'
             })
-            counter_value.string = '—'
+            number.string = '…'
             counter.append(label)
-            counter.append(counter_value)
+            counter.append(number)
             footer.append(counter)
-            # Defer loading so the external service cannot block page rendering.
-            script = soup.new_tag('script', src='https://counterapi.com/c.js', defer='')
+            script = soup.new_tag('script', src='assets/visitor-counter.js', defer='')
             soup.body.append(script)
         # Declare the canonical address so search engines use the published
         # GitHub Pages URL rather than an internal repository path.
