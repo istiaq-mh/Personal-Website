@@ -1,44 +1,42 @@
-// An approximate, site-wide unique-visitor count for the footer.
-// Privacy note: the counting service sees the visitor's IP / browser info
-// to deduplicate visits. We don't collect or store identifiers in this site.
+// Load the official Busuanzi site-wide unique-visitor counter.
+// If a third-party resource is blocked or unavailable, show a clear status.
 (function () {
   'use strict';
-  async function refreshVisitorCount() {
-    const display = document.querySelector('[data-site-unique-visitors]');
-    if (!display) return;
-    try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 10000);
-      let response;
-      try {
-        response = await fetch('https://bsz.saop.cc/api', {
-          method: 'POST',
-          mode: 'cors',
-          credentials: 'include',
-          cache: 'no-store',
-          headers: { 'x-bsz-referer': location.href },
-          signal: controller.signal
-        });
-      } finally {
-        clearTimeout(timer);
+  function init() {
+    const count = document.getElementById('busuanzi_site_uv');
+    if (!count) return;
+    const endpoint = 'https://cdn.busuanzi.cc/busuanzi/3.6.9/busuanzi.min.js';
+    let finished = false;
+    const isCount = () => /^\d[\d,]*$/.test((count.textContent || '').trim());
+    let timeout;
+    const observer = new MutationObserver(() => {
+      if (isCount() && !finished) {
+        finished = true;
+        clearTimeout(timeout);
+        observer.disconnect();
+        count.title = 'Approximate site-wide unique visitors';
       }
-      if (!response.ok) throw new Error('Counter service returned ' + response.status);
-      const result = await response.json();
-      const value = Number(result && result.data && result.data.site_uv);
-      if (result.success !== true || !Number.isFinite(value) || value < 0) {
-        throw new Error('Counter service returned invalid visitor data');
-      }
-      display.textContent = value.toLocaleString('en-US');
-      display.title = 'Approximate unique visitors to this website';
-    } catch (error) {
-      display.textContent = 'Unavailable';
-      display.title = 'Visitor count is temporarily unavailable';
-      console.warn('Visitor counter unavailable:', error);
-    }
+    });
+    observer.observe(count, {childList: true, characterData: true, subtree: true});
+    const fail = reason => {
+      if (finished) return;
+      finished = true;
+      clearTimeout(timeout);
+      observer.disconnect();
+      count.textContent = 'Unavailable';
+      count.title = 'External visitor counter could not load';
+      console.warn('Visitor counter:', reason);
+    };
+    timeout = setTimeout(() => fail('No visitor count was returned'), 12000);
+    const script = document.createElement('script');
+    script.src = endpoint;
+    script.async = true;
+    script.onerror = () => fail('Failed to load the counting service');
+    document.head.appendChild(script);
   }
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', refreshVisitorCount, { once: true });
+    document.addEventListener('DOMContentLoaded', init, {once:true});
   } else {
-    refreshVisitorCount();
+    init();
   }
-}());
+})();
