@@ -212,7 +212,7 @@ def main():
             counter.append(label)
             counter.append(number)
             footer.append(counter)
-            script = soup.new_tag('script', src='https://busuanzi.9420.ltd/js', defer='')
+            script = soup.new_tag('script', src='assets/visitor-counter.js', defer='')
             soup.body.append(script)
         # Declare the canonical address so search engines use the published
         # GitHub Pages URL rather than an internal repository path.
